@@ -21,8 +21,5 @@ Managing bookmarks should be fun and currently, your browser does not offer a fu
 ## Where can I try out Kies.boo?
 You can visit [Kies.boo](https://kies.boo) *(on a desktop screen - for now)* and log in with Discord or Github. Then Visit your profile > Import more to import your existing browser bookmarks to Kies.boo. Have fun!
 
-## Is it safe to use Kies.boo?
-At this moment of writing most of the codebase has undergone little to no security testing and therefore it's not adviced to host your data on Kies.boo just yet. 
-
 ## Disclaimer
-I, the developer of Kies.boo, am not responsible for anything that may or may not happen to your data when using Kies.boo. 
+**I, the developer of Kies.boo, am not responsible for anything that may or may not happen to your data when using Kies.boo. At this moment of writing most of the codebase has undergone little to no security testing and therefore it's not adviced to host your data on Kies.boo just yet.**
