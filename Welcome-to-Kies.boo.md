@@ -5,7 +5,7 @@ I created Kies.boo because I felt bookmarks deserved more love, more control and
 Kies.boo allows you to add, edit, tag, save and delete your bookmarks. The system offers a way to import your bookmarks from your browser (Edge, Firefox, Chrome and Safari on desktop all supported) and auto-tag the contents as best as it can. On top of that there is an underlying API that allows you to add bookmarks programatically, for example through a bookmarklet, browser extension or heck, even through console. 
 
 ## Your Kies.boo, your design
-Kies.boo is customisable with dark & light mode, custom background colours, gradients and photos (from @Unsplash). Future releases of Kies.boo will offer many more customisation options!
+Kies.boo is customisable with dark & light mode, custom background colours, gradients and photos (from [@Unsplash](https://github.com/unsplash)). Future releases of Kies.boo will offer many more customisation options!
 
 ## What does kies.boo mean? 
 I like calling bookmarks "bookies" and boo.kies wasn't an option, but kies.boo was so I went with that. 7 letters, easy to remember, easy to type. And after using Kies.boo I can guarantee it'll become your boo as well 😄 
