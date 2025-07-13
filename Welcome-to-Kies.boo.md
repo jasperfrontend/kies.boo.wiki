@@ -8,7 +8,7 @@ Kies.boo allows you to add, edit, tag, save and delete your bookmarks. The syste
 Kies.boo is customisable with dark & light mode, custom background colours, gradients and photos (from @Unsplash). Future releases of Kies.boo will offer many more customisation options!
 
 ## What does kies.boo mean? 
-I like calling bookmarks "bookies" and boo.kies wasn't an option, but kies.boo was so I went with that. 7 letters, easy to rememeber, easy to type. And after using Kies.boo I can guarantee it'll become your boo as well 😄 
+I like calling bookmarks "bookies" and boo.kies wasn't an option, but kies.boo was so I went with that. 7 letters, easy to remember, easy to type. And after using Kies.boo I can guarantee it'll become your boo as well 😄 
 
 ## What are the future plans?
 I want to make Kies.boo a versatible bookmark tool that lives in your browser on your PC, but also on your phone, tablet or however you consume contents on the internet. On top of that I want to work on deep automation and browser history harvesting (in a good way) to automatically save and organise the content you visit and appreciate the most on the internet. 
