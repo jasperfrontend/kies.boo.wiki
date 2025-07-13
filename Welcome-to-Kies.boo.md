@@ -16,6 +16,7 @@ I want to make Kies.boo a versatible bookmark tool that lives in your browser on
 Managing bookmarks should be fun and currently, your browser does not offer a fun or nice or visually attractive way to manage your bookmarks. For example, look at this dreadful bookmark manage window in Mozilla Firefox. It's awful and I feel your bookmarks deserve more than this.
 
 ![Firefox Bookmark Management Screen](https://jasper.monster/sharex/firefox_nyhRvLT513.png)
+
 *The Firefox Bookmark Management Screen*
 
 ## Where can I try out Kies.boo?
