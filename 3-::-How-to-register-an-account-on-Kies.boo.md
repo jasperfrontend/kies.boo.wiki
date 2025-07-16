@@ -9,7 +9,7 @@ If you would like to log in to Kies.boo through other providers (Eg. Figma, Noti
 </details>
 <details>
 <summary>Can I also log in with username and password?</summary>
-No. Logging in with username and password is simply unsafe for you. [Read why](https://www.pingidentity.com/en/resources/blog/post/what-you-can-do-about-insecure-passwords.html). You can only log in to Kies.boo with social login.
+No. Logging in with username and password is simply unsafe for you. <a href="https://www.pingidentity.com/en/resources/blog/post/what-you-can-do-about-insecure-passwords.html">Read why</a>. You can only log in to Kies.boo with social login.
 </details>
 <details>
 <summary>Will you build in logging in with username and password in the future?</summary>
