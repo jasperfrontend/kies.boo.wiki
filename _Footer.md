@@ -1,1 +1,0 @@
-Visit [kies.boo](https://kies.boo). The bookmark tool for neurospicy people with a keyboard obsession.
