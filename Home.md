@@ -132,10 +132,17 @@ Kies.boo is actively developed by [@jasper](https://github.com/jasperfrontend) w
 
 ### Recent Additions
 - Experimental domain collapsing feature. Saved 23 YouTube Music bookmarks in a row and now your bookmarks table feels overwhelming? Just collapse repeating results and only show the first 5. It's not the most perfectly worked out feature yet, but the core essence works and it makes the bookmarks look a lot less intrusive. 
-- Enhanced keyboard navigation. Vuetify dropped an amazing [hotkey API](https://vuetifyjs.com/en/api/use-hotkey/) so I integrated that. Easy as heck, very effective.
-- Improved user preferences system. I've been working hard to make more features on Kies.boo a user setting. Future updates will include page width, table transparency, setting a custom username, more customization on what happens when you double-click a row, table or card view.
-- Advanced background customization. I integrated the glorious Unsplash API and now you have a wealth of free, high-res images available at just a few clicks. Go check it out under Profile > Change background. Hit your profile picture on top right of any screen!
-- Secure API key management which paves the way for bookmarklets and browser extensions. Current implementation is a bookmarklet you can save to your favourites toolbar in your browser so you can 1-click-save websites you visit. It works kinda awesome if I say so myself!
+<img width="430" height="107" alt="image" src="https://github.com/user-attachments/assets/beef0ed6-5c75-4da8-907a-da4e3bf8f017" />
+
+_Enable the experimental feature to collapse rows automatically!_
+
+- Enhanced keyboard navigation. Vuetify dropped an amazing [hotkey API](https://vuetifyjs.com/en/api/use-hotkey/) so I integrated that. Easy as heck, very effective. Type Ctrl+/ to view the [keyboard shortcuts](https://github.com/jasperfrontend/kies.boo/wiki/2-::-Keyboard-shortcuts) dialog.
+- Improved user preferences system. I've been working hard to make more features on Kies.boo a user setting and normalise the heck out the data so that implementing future user settings is "easier". Future updates will include table width and transparency, custom username setting, more customization on what happens when you double-click a row, choose table, card or list view.
+- Advanced background customization. I integrated the glorious [Unsplash API](https://unsplash.com/developers) (literally, it's amazing - and so fast) and now you have a wealth of free, high-res images available at just a few clicks. Go check it out, hit your profile picture on top right of any screen.
+<img width="596" height="331" alt="image" src="https://github.com/user-attachments/assets/56533cbe-e885-4577-a83f-5939c568ea06" />
+_Choose either an Unsplash background, a gradient or a solid color as your background._ 
+
+- Secure API key management which paves the way for bookmarklets, browser extensions and console integration. Current implementation is a bookmarklet you can save to your favourites toolbar in your browser so you can 1-click-save websites you visit. I will work on more implementations based on this secure authentication flow. 
 
 ---
 
