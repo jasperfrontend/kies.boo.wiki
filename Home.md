@@ -142,6 +142,7 @@ _Enable the experimental feature to collapse rows automatically!_
 - Improved user preferences system. I've been working hard to make more features on Kies.boo a user setting and normalise the heck out the data so that implementing future user settings is "[easier](https://github.com/jasperfrontend/kies.boo/blob/main/src/composables/useUserPreferences.js)". Future updates will include table width and transparency, custom username setting, more customization on what happens when you double-click a row, choose table, card or list view.
 - Advanced background customization. I integrated the glorious [Unsplash API](https://unsplash.com/developers) (literally, it's amazing - and so fast) and now you have a wealth of free, high-res images available at just a few clicks. Go check it out, hit your profile picture on top right of any screen.
 <img width="596" height="331" alt="image" src="https://github.com/user-attachments/assets/56533cbe-e885-4577-a83f-5939c568ea06" />
+
 _Choose either an Unsplash background, a gradient or a solid color as your background._ 
 
 - Secure API key management which paves the way for bookmarklets, browser extensions and console integration. Current implementation is a bookmarklet you can save to your favourites toolbar in your browser so you can 1-click-save websites you visit. I will work on more implementations based on this secure authentication flow. 
