@@ -5,7 +5,7 @@ To register, just visit https://kies.boo and you'll be automatically redirected 
 ## FAQ
 <details>
 <summary>I don't have a Discord nor a Github account. Will there be more social login providers in the future?</summary>
-Yeah, I will implement more providers in the future. See #6.
+Yeah, I will implement more providers in the future. See [#6](../issues/6).
 </details>
 <details>
 <summary>Can I also log in with username and password?</summary>
