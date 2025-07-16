@@ -12,10 +12,10 @@ Alt + K | Focus search bar
 ## Navigation
 Shortcut | Action
 -- | --
-G B | Go to Bookmarks page
-G T | Go to Tags page
-G P | Go to Saved Paths page
-G U | Go to User Profile page
+G then B | Go to Bookmarks page
+G then T | Go to Tags page
+G then P | Go to Saved Paths page
+G then U | Go to User Profile page
 
 ## Table Navigation
 Shortcut | Action
