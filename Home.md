@@ -2,7 +2,7 @@
 
 Kies.boo is aiming to become a modern, feature-rich bookmark management platform designed to help you collect, organize, and rediscover your favorite web content with ease. Built with Vue 3, Vuetify and Supabase, it offers a sleek interface and powerful features for managing your digital bookmarks.
 
-[Read the development status](#development-status)
+[Read the development status](./#development-status)
 
 ## Core Features
 
